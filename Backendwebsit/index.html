@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rahul Bakal | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:," />
+  <meta name="description" content="Rahul Bakal's simple personal portfolio website." />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="#home" class="logo">Rahul Bakal</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero container reveal">
+      <div class="hero-text">
+        <h1>Hi, I'm Rahul Bakal</h1>
+        <p class="subtitle">Frontend developer building clean and simple websites.</p>
+        <div class="cta">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/profile.jpg" alt="Rahul Bakal portrait" />
+      </div>
+    </section>
+
+    <section id="about" class="section container reveal">
+      <h2 class="section-title">About Me</h2>
+      <p>
+        I enjoy turning ideas into user-friendly web pages using HTML, CSS, and JavaScript.
+        I focus on simplicity, readability, and performance.
+      </p>
+    </section>
+
+    <section id="skills" class="section container reveal">
+      <h2 class="section-title">Skills</h2>
+      <ul class="skills-grid">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Responsive Design</li>
+        <li>Git & GitHub</li>
+        <li>Basic React</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section container reveal">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>A short description of what this project does and the tools used.</p>
+          <a class="btn small" href="#" target="_blank" rel="noreferrer noopener">View</a>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>A short description of what this project does and the tools used.</p>
+          <a class="btn small" href="#" target="_blank" rel="noreferrer noopener">View</a>
+        </article>
+        <article class="card">
+          <h3>Project Three</h3>
+          <p>A short description of what this project does and the tools used.</p>
+          <a class="btn small" href="#" target="_blank" rel="noreferrer noopener">View</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container reveal">
+      <h2 class="section-title">Contact</h2>
+      <form class="contact-form" name="contact">
+        <div class="grid">
+          <label>Name <input name="name" type="text" required /></label>
+          <label>Email <input name="email" type="email" required /></label>
+        </div>
+        <label>Message <textarea name="message" rows="4" required></textarea></label>
+        <button class="btn primary" type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2025</span> Rahul Bakal. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
+
+
